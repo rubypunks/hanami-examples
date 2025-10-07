@@ -1,0 +1,41 @@
+# frozen_string_literal: true
+
+source 'https://rubygems.org'
+
+gem 'dry-operation'
+gem 'dry-types', '~> 1.7'
+gem 'hanami', '~> 2.3.0.beta'
+gem 'hanami-assets', '~> 2.3.0.beta'
+gem 'hanami-controller', '~> 2.3.0.beta'
+gem 'hanami-db', '~> 2.3.0.beta'
+gem 'hanami-router', '~> 2.3.0.beta'
+gem 'hanami-validations', '~> 2.3.0.beta'
+gem 'hanami-view', '~> 2.3.0.beta'
+gem 'pg'
+gem 'puma'
+gem 'rake'
+
+group :development do
+  gem 'hanami-webconsole', '~> 2.3.0.beta'
+end
+
+group :development, :test do
+  gem 'dotenv'
+end
+
+group :cli, :development do
+  gem 'hanami-reloader', '~> 2.3.0.beta'
+end
+
+group :cli, :development, :test do
+  gem 'hanami-rspec', '~> 2.3.0.beta'
+end
+
+group :test do
+  # Database
+  gem 'database_cleaner-sequel'
+
+  # Web integration
+  gem 'capybara'
+  gem 'rack-test'
+end
